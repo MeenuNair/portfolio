@@ -1,0 +1,104 @@
+/* Full height sections */
+section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home { 
+  background: linear-gradient(to right, #ff9800, #f44336); 
+  color: #fff; 
+}
+
+.about { background: #cfc5c5; }
+
+.skills { background: #ffe082; }
+
+.projects { background: #e8f5e9; }
+
+.contact { 
+  background: #212529; 
+  color: #fff; 
+}
+
+/* Skill cards */
+.skill-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.skill-card:hover {
+  transform: translateY(-5px);
+  background: #343a40;
+  color: #fff;
+}
+
+/* Project cards */
+.project-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card img {
+  height: 200px;
+  object-fit: cover;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.project-card .btn {
+  transition: 0.3s;
+}
+.project-card .btn:hover {
+  background: #145a32;
+  color: #e0dcdc;
+}
+
+/* Social icons */
+.social-icon {
+  font-size: 28px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.whatsapp { background: #25D366; }
+.instagram { background: #E1306C; }
+.gmail { background: #D44638; }
+.linkedin { background: #0077B5; }
+
+.social-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px rgba(255,255,255,0.6);
+}
+/* Footer */
+.footer {
+  background: #111;
+}
+.footer-link {
+  margin: 0 10px;
+  color: #bbb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.footer-link:hover {
+  color: #ffc107;
+}
+.footer p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
